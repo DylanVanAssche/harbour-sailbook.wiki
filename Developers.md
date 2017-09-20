@@ -26,7 +26,10 @@ If you already know what you want to add/fix, feel free to make a Pull Request w
 	- Short without a lot of technical knowhow
 	- [KISS principle](https://en.wikipedia.org/wiki/KISS_principle)
 
-2. **Testing environment**: This includes:
+2. **Fixed issues**: Use the Github Fixed syntax to automatically close the issues
+    `Fixed #ISSUE`
+
+3. **Testing environment**: This includes:
     - Sailfish OS version
     - Hardware
     - Other possibly relevant information (for example: _SFOS patches, ..._)
