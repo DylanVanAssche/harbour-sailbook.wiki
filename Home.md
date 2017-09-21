@@ -22,4 +22,3 @@ Glad to here you want to help improve Sailbook! There are several things you can
 * Translate Sailbook in your own language on Transifex: [Transifex project](https://www.transifex.com/sailbook/sailbook/) and [more information](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Translators).
 * Report bugs: [more information](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Bug-reports).
 * Develop new features, fix bugs, ... : [more information](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Developers).
-* 
