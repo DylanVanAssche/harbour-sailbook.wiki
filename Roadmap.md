@@ -16,8 +16,14 @@ Every release has a roadmap with Github issues containing the information about 
 ## Following up
 Progress of every issue in the roadmap is tracked using Github Projects.
 An issue can be in 5 different states:
-    - **Backlog:** to-do list
-    - **In Progress:** issues that are currently being worked on
-    - **Blocked:** issues that are waiting for something and can't continue without it.
-    - **Review:** a completed issue needs a review before merging.
-    - **Done:** merged issue into master
+
+* **Backlog:** to-do list
+* **In Progress:** issues that are currently being worked on
+* **Blocked:** issues that are waiting for something and can't continue without it.
+* **Review:** a completed issue needs a review before merging.
+* **Done:** merged issue into master
+
+A more high-level progress indicator is available as a Github milestone
+
+## Finished
+When a roadmap has been completed, a release is made according to these notes: [release information](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Releases)
