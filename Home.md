@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="https://raw.githubusercontent.com/Sailbook/harbour-sailbook/master/icons/256x256/harbour-sailbook.png" width="256px" alt="Sailbook">
+  <img src="https://raw.githubusercontent.com/Xray1870/harbour-fileman/master/icons/256x256/harbour-fileman.png" width="256px" alt="Fileman">
   <br>
   <br>
   Fileman Wiki
@@ -14,5 +14,5 @@ Fileman a tool to view files on Jolla's [Sailfish OS](https://www.sailfishos.org
 Thank you for using Fileman in the first place, we're working hard to improve Fileman every day.
 Unfortunately, sometimes bugs can appear on your device while using Fileman, if you report them we can try to fix them for the next release.
 
-You can find [here](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Bug-reports) how to report correctly a bug in Sailbook.
+You can find [here](https://github.com/DylanVanAssche/harbour-sailbook/wiki/Bug-reports) how to report correctly a bug in Fileman.
 
